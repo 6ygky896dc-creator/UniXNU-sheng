@@ -32,8 +32,8 @@ ROOT = Path(__file__).resolve().parents[1]
 VOLUMES = ROOT / '.cache/firmware/target-volumes'
 OUT = ROOT / 'build/userdata-root'
 MIB = 1024 * 1024
-# LUN 0 GPT entry 28 "userdata", read from the tablet (docs/native-ufs.md): LBAs 0x2f3840..0x3d0abfa
-USERDATA_BYTES = (0x3d0abfa - 0x2f3840 + 1) * 4096
+# LUN 0 GPT entry 28 "userdata", read from the tablet (docs/native-ufs.md): LBAs 0x1d0ab00..0x3d0aaff
+USERDATA_BYTES = (0x3d0aaff - 0x1d0ab00 + 1) * 4096
 WINDOWS = (('OS', '044-76040-038.dmg'), ('SystemOS', '044-76034-038.dmg'))
 CHUNK = 8 * MIB
 
